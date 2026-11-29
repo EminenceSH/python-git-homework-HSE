@@ -1,0 +1,6 @@
+signature,count
+"Suspicious Login Attempt",28
+"Port Scan Detected",20
+"Malware Signature Match",14
+"Access Denied",10
+"Phishing URL Detected",8

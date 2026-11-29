@@ -9,6 +9,7 @@
 | [`hello.py`](hello.py) | Приветствие и вычисление квадрата числа. |
 | [`example.ipynb`](example.ipynb) | Блокнот Jupyter Notebook с примером выполнения Python-кода. |
 | [`api_homework/`](api_homework/README.md) | Программы для GET-запросов, обработки JSON и получения погоды через API. |
+| [`scapy_xss_lab/`](scapy_xss_lab/README.md) | Захват HTTP-трафика Scapy, анализ PCAP и исследование XSS в учебном Google Gruyere. |
 
 ## Требования
 
@@ -56,3 +57,7 @@ python api_homework/posts.py
 Разработка примера `hello.py` с добавлением функции возведения в квадрат выполнена в отдельной ветке и объединена с `main` через [Pull Request #1](https://github.com/EminenceSH/python-git-homework-HSE/pull/1).
 
 Примеры работы с HTTP API добавлены через [Pull Request #2](https://github.com/EminenceSH/python-git-homework-HSE/pull/2).
+
+## Анализ HTTP-трафика и XSS
+
+В каталоге [`scapy_xss_lab/`](scapy_xss_lab/README.md) находятся инструменты для захвата HTTP-трафика в PCAP, анализа GET/POST и HTTP-ответов, а также сравнения обычных запросов с XSS-тестами на изолированном Google Gruyere. Для эксперимента необходим локальный HTTP-сервер и реальные файлы захвата. Подробные инструкции приведены в документации каталога.

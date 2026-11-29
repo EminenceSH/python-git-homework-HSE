@@ -94,3 +94,7 @@ PCAP может содержать cookies, идентификаторы сес�
 - [Официальная документация Scapy — HTTP](https://scapy.readthedocs.io/en/stable/layers/http.html)
 - [Google Gruyere — подготовка](https://google-gruyere.appspot.com/part1)
 - [Google Gruyere — XSS](https://google-gruyere.appspot.com/part2)
+
+## Результаты анализа
+
+[Фактический анализ обычного HTTP-трафика и XSS-проверки](traffic_analysis.md) содержит сравнительную таблицу и выдержки из полученных ответов сервера. Выполнение JavaScript в браузере требует отдельного подтверждения.

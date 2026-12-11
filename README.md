@@ -12,6 +12,7 @@
 | [`scapy_xss_lab/`](scapy_xss_lab/README.md) | Захват HTTP-трафика Scapy, анализ PCAP и исследование XSS в учебном Google Gruyere. |
 | [`hw9_events/`](hw9_events/README.md) | Анализ событий информационной безопасности из JSON с Pandas, Matplotlib и Seaborn. |
 | [`hw10_cve_poc/`](hw10_cve_poc/README.md) | Описание CVE-2021-41773 и безопасная офлайн-демонстрация Path Traversal. |
+| [`hw11_security_logs/`](hw11_security_logs/README.md) | Анализ WinEventLog и DNS (BOTS v1): нормализация, индикаторы проверки и топ-10. |
 
 ## Требования
 
@@ -71,3 +72,7 @@ python api_homework/posts.py
 ## Моделирование CVE-уязвимости
 
 В каталоге [`hw10_cve_poc/`](hw10_cve_poc/README.md) находится описание CVE-2021-41773 и небольшой Python PoC, который формирует демонстрационный HTTP-запрос с закодированным обходом пути **без отправки его в сеть**. Включены пример вывода и автоматические тесты.
+
+## Анализ журналов безопасности
+
+В каталоге [`hw11_security_logs/`](hw11_security_logs/README.md) приведены анализ учебного фрагмента BOTS v1, нормализованные таблицы WinEventLog и DNS, выявленные индикаторы для дополнительной проверки, диаграммы и автоматические тесты. Подробные результаты и ограничения приведены в [аналитической записке](hw11_security_logs/results/analysis.md).

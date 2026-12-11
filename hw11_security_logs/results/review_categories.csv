@@ -1,0 +1,6 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: review_categories.csv>
+index,category,count
+0,Windows EventID 4703,12
+1,DNS: метка c2/beacon,1
+2,DNS: нестандартная метка,1

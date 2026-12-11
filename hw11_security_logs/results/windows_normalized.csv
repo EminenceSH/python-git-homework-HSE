@@ -1,0 +1,38 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: windows_normalized.csv>
+index,source_offset,timestamp_source,computer,event_code,log_name,user,process_name,object_name,action,requires_review,review_reason
+0,41160,2016-08-28 16:02:21.000 MDT,we3436srv.waynecorpinc.local,4688,Security,we3436srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+1,41161,2016-08-28 16:02:21.000 MDT,we1159srv.waynecorpinc.local,4689,Security,we1159srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,success,False,
+2,41162,2016-08-28 16:02:20.000 MDT,we9028srv.waynecorpinc.local,4624,Security,we9028srv$,-,,success,False,
+3,41163,2016-08-28 16:02:20.000 MDT,we5878srv.waynecorpinc.local,4703,Security,we5878srv$,C:\Windows\System32\svchost.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+4,41164,2016-08-28 16:02:20.000 MDT,we3997srv.waynecorpinc.local,4703,Security,we3997srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+5,41165,2016-08-28 16:02:20.000 MDT,we9269srv.waynecorpinc.local,4703,Security,we9269srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+6,41166,2016-08-28 16:02:20.000 MDT,we7127srv.waynecorpinc.local,4689,Security,we7127srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,success,False,
+7,41167,2016-08-28 16:02:20.000 MDT,we5689srv.waynecorpinc.local,4688,Security,-,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,,success,False,
+8,41168,2016-08-28 16:02:20.000 MDT,we1662srv.waynecorpinc.local,4703,Security,we1662srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+9,41169,2016-08-28 16:02:20.000 MDT,we3652srv.waynecorpinc.local,4688,Security,we3652srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+10,41170,2016-08-28 16:02:19.000 MDT,we5156srv.waynecorpinc.local,4689,Security,we5156srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,success,False,
+11,41171,2016-08-28 16:02:19.000 MDT,we7006srv.waynecorpinc.local,4688,Security,we7006srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+12,41172,2016-08-28 16:02:19.000 MDT,we8229srv.waynecorpinc.local,4688,Security,-,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,success,False,
+13,41173,2016-08-28 16:02:19.000 MDT,we8592srv.waynecorpinc.local,4688,Security,-,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,success,False,
+14,41174,2016-08-28 16:02:19.000 MDT,we6406srv.waynecorpinc.local,4689,Security,we6406srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,success,False,
+15,41175,2016-08-28 16:02:19.000 MDT,we9390srv.waynecorpinc.local,4703,Security,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+16,41176,2016-08-28 16:02:18.000 MDT,we9054srv.waynecorpinc.local,4688,Security,we9054srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,success,False,
+17,41177,2016-08-28 16:02:18.000 MDT,we9390srv.waynecorpinc.local,4703,Security,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+18,41178,2016-08-28 16:02:18.000 MDT,we4664srv.waynecorpinc.local,4624,Security,we4664srv$,-,,success,False,
+19,41179,2016-08-28 16:02:18.000 MDT,we2419srv.waynecorpinc.local,4688,Security,we2419srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+20,41180,2016-08-28 16:02:18.000 MDT,we6908srv.waynecorpinc.local,4689,Security,we6908srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+21,41181,2016-08-28 16:02:18.000 MDT,we2813srv.waynecorpinc.local,4689,Security,we2813srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,success,False,
+22,41182,2016-08-28 16:02:17.000 MDT,we8018srv.waynecorpinc.local,4703,Security,we8018srv$,C:\Windows\System32\svchost.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+23,41183,2016-08-28 16:02:17.000 MDT,we7075srv.waynecorpinc.local,4703,Security,we7075srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+24,41184,2016-08-28 16:02:17.000 MDT,we8460srv.waynecorpinc.local,4656,Security,Lara.Culbreth,C:\Windows\System32\cleanmgr.exe,C:\Windows\diagnostics\system\Apps,success,False,
+25,41185,2016-08-28 16:02:17.000 MDT,we4837srv.waynecorpinc.local,4703,Security,we4837srv$,C:\Windows\System32\svchost.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+26,41186,2016-08-28 16:02:17.000 MDT,we4404srv.waynecorpinc.local,4689,Security,we4404srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,success,False,
+27,41187,2016-08-28 16:02:17.000 MDT,we8153srv.waynecorpinc.local,4689,Security,we8153srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,success,False,
+28,41188,2016-08-28 16:02:17.000 MDT,we6867srv.waynecorpinc.local,4689,Security,we6867srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,,success,False,
+29,41189,2016-08-28 16:02:17.000 MDT,we5364srv.waynecorpinc.local,4689,Security,we5364srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,success,False,
+30,41190,2016-08-28 16:02:17.000 MDT,we1159srv.waynecorpinc.local,4703,Security,we1159srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+31,41191,2016-08-28 16:02:17.000 MDT,we3134srv.waynecorpinc.local,4688,Security,we3134srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,success,False,
+32,41192,2016-08-28 16:02:17.000 MDT,we8670srv.waynecorpinc.local,4703,Security,we8670srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+33,41193,2016-08-28 16:02:17.000 MDT,we7887srv.waynecorpinc.local,4703,Security,we7887srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,success,True,Изменение прав токена (4703); проверить контекст процесса
+34,41194,2016-08-28 16:02:17.000 MDT,we8382srv.waynecorpinc.local,4624,Security,we8382srv$,-,,success,False,

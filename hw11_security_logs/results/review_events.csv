@@ -1,0 +1,17 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: review_events.csv>
+index,source,category,observable,source_offset,reason
+0,WinEventLog,Windows EventID 4703,4703 · we5878srv,41163,Изменение прав токена (4703); проверить контекст процесса
+1,WinEventLog,Windows EventID 4703,4703 · we3997srv,41164,Изменение прав токена (4703); проверить контекст процесса
+2,WinEventLog,Windows EventID 4703,4703 · we9269srv,41165,Изменение прав токена (4703); проверить контекст процесса
+3,WinEventLog,Windows EventID 4703,4703 · we1662srv,41168,Изменение прав токена (4703); проверить контекст процесса
+4,WinEventLog,Windows EventID 4703,4703 · we9390srv,41175,Изменение прав токена (4703); проверить контекст процесса
+5,WinEventLog,Windows EventID 4703,4703 · we9390srv,41177,Изменение прав токена (4703); проверить контекст процесса
+6,WinEventLog,Windows EventID 4703,4703 · we8018srv,41182,Изменение прав токена (4703); проверить контекст процесса
+7,WinEventLog,Windows EventID 4703,4703 · we7075srv,41183,Изменение прав токена (4703); проверить контекст процесса
+8,WinEventLog,Windows EventID 4703,4703 · we4837srv,41185,Изменение прав токена (4703); проверить контекст процесса
+9,WinEventLog,Windows EventID 4703,4703 · we1159srv,41190,Изменение прав токена (4703); проверить контекст процесса
+10,WinEventLog,Windows EventID 4703,4703 · we8670srv,41192,Изменение прав токена (4703); проверить контекст процесса
+11,WinEventLog,Windows EventID 4703,4703 · we7887srv,41193,Изменение прав токена (4703); проверить контекст процесса
+12,DNS,DNS: нестандартная метка,DNS · ajd92jd9d.com,50002,Необычная буквенно-цифровая метка домена (требует проверки)
+13,DNS,DNS: метка c2/beacon,DNS · c2.maliciousdomain.com,50003,Метка c2/beacon в имени домена (требует проверки)

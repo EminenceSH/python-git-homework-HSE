@@ -1,0 +1,6 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: dns_normalized.csv>
+index,source_offset,timestamp_source,computer,event_code,log_name,client_ip,query_name,query_type,response_code,requires_review,review_reason
+0,50001,"2016-08-29 10:15:01 (local, TZ unknown)",we3436srv.waynecorpinc.local,DNS,DNS,192.168.1.25,google.com,A,NOERROR,False,
+1,50002,"2016-08-29 10:17:12 (local, TZ unknown)",wkstn01.waynecorpinc.local,DNS,DNS,192.168.1.77,ajd92jd9d.com,A,NOERROR,True,Необычная буквенно-цифровая метка домена (требует проверки)
+2,50003,"2016-08-29 10:20:30 (local, TZ unknown)",wkstn02.waynecorpinc.local,DNS,DNS,192.168.1.88,c2.maliciousdomain.com,A,NOERROR,True,Метка c2/beacon в имени домена (требует проверки)

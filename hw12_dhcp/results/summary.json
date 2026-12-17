@@ -1,0 +1,39 @@
+{
+  "source_file": "HW12_dhcp.pcapng",
+  "backend": "stdlib PCAPNG reader (limited Ethernet/IPv4 support)",
+  "total_packets": 4,
+  "protocol_counts": {
+    "DHCP": 4
+  },
+  "dns_query_count": 0,
+  "dhcp_type_counts": {
+    "Discover": 1,
+    "Offer": 1,
+    "Request": 1,
+    "ACK": 1
+  },
+  "xid_groups": {
+    "0x00003d1d": [
+      "Discover",
+      "Offer"
+    ],
+    "0x00003d1e": [
+      "Request",
+      "ACK"
+    ]
+  },
+  "observed_source_ips": [
+    "0.0.0.0",
+    "192.168.0.1"
+  ],
+  "observed_destination_ips": [
+    "192.168.0.10",
+    "255.255.255.255"
+  ],
+  "tcp_sessions_observed": false,
+  "notes": [
+    "No DNS queries appear in the supplied capture.",
+    "UDP datagrams are network exchanges, not established TCP sessions.",
+    "Different XIDs represent separate DHCP transaction IDs; do not merge them into one transaction."
+  ]
+}

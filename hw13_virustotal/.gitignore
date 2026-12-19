@@ -1,0 +1,5 @@
+# Do not publish unreviewed live API replies or local secrets.
+results/response_live.json
+.env
+__pycache__/
+*.pyc

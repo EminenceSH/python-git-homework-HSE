@@ -27,4 +27,4 @@ JSON-ответ API:
 Безопасных: 2
 Неопределённых: 5
 
-Результат сохранён: /mnt/data/hw13_virustotal/results/response_mock.json
+Результат сохранён: hw13_virustotal/results/response_mock.json

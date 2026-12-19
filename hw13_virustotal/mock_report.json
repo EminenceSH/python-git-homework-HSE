@@ -1,0 +1,18 @@
+{
+  "data": {
+    "type": "file",
+    "id": "44d88612fea8a8f36de82e1278abb02f",
+    "attributes": {
+      "last_analysis_stats": {
+        "malicious": 3,
+        "suspicious": 1,
+        "harmless": 2,
+        "undetected": 5
+      }
+    }
+  },
+  "meta": {
+    "source": "local_mock_server",
+    "disclaimer": "SYNTHETIC EXAMPLE. Figures are invented for an educational test and are NOT a VirusTotal report."
+  }
+}

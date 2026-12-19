@@ -1,0 +1,30 @@
+Режим: локальный mock-сервер (имитация API, без внешнего запроса)
+Статистика СИНТЕТИЧЕСКАЯ, не является результатом VirusTotal.
+
+JSON-ответ API:
+{
+  "data": {
+    "type": "file",
+    "id": "44d88612fea8a8f36de82e1278abb02f",
+    "attributes": {
+      "last_analysis_stats": {
+        "malicious": 3,
+        "suspicious": 1,
+        "harmless": 2,
+        "undetected": 5
+      }
+    }
+  },
+  "meta": {
+    "source": "local_mock_server",
+    "disclaimer": "SYNTHETIC EXAMPLE. Figures are invented for an educational test and are NOT a VirusTotal report."
+  }
+}
+
+Статистика анализа файла:
+Вредоносных детектов: 3
+Подозрительных: 1
+Безопасных: 2
+Неопределённых: 5
+
+Результат сохранён: hw13_virustotal/results/response_mock.json

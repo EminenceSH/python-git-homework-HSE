@@ -1,6 +1,6 @@
 {
   "source_file": "HW12_dhcp.pcapng",
-  "backend": "stdlib PCAPNG reader (limited Ethernet/IPv4 support)",
+  "backend": "pyshark + TShark (DHCP option cross-check: stdlib)",
   "total_packets": 4,
   "protocol_counts": {
     "DHCP": 4

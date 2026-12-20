@@ -4,6 +4,7 @@ Extract packet metadata, DHCP exchange and DNS queries; save CSV, JSON and SVG.
 """
 
 import argparse
+import asyncio
 import importlib.util
 import json
 from pathlib import Path
@@ -32,9 +33,12 @@ def decode_with_pyshark(path: Path) -> list[dict]:
     import pyshark
 
     reference = read_pcapng(path)
-    capture = pyshark.FileCapture(str(path), keep_packets=False)
+    # PyShark 0.6's default loop setup uses child-watcher APIs removed in Python 3.14.
+    loop = asyncio.new_event_loop()
+    capture = None
     rows = []
     try:
+        capture = pyshark.FileCapture(str(path), keep_packets=False, eventloop=loop)
         for packet in capture:
             index = len(rows)
             if index >= len(reference):
@@ -59,7 +63,11 @@ def decode_with_pyshark(path: Path) -> list[dict]:
                     row['dns_query'] = packet.dns.qry_name
             rows.append(row)
     finally:
-        capture.close()
+        try:
+            if capture is not None:
+                capture.close()
+        finally:
+            loop.close()
     if len(rows) != len(reference):
         raise ValueError('Packet counts disagree between parsers')
     return rows

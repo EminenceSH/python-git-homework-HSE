@@ -15,6 +15,7 @@
 | [`hw11_security_logs/`](hw11_security_logs/README.md) | Анализ WinEventLog и DNS (BOTS v1): нормализация, индикаторы проверки и топ-10. |
 | [`hw12_dhcp/`](hw12_dhcp/README.md) | Форензика сетевого дампа PCAPNG: DHCP, IP-адреса, анализ потоков и временная диаграмма. |
 | [`hw13_virustotal/`](hw13_virustotal/README.md) | Запросы к VirusTotal API v3: авторизация, JSON, mock-сервер и реальный API. |
+| [`python-threat-monitor/`](python-threat-monitor/README.md) | Итоговая работа: автоматизированный мониторинг угроз на основе Suricata и VirusTotal API v3, корреляция событий, оценка риска, реагирование, отчёты и графики. |
 
 ## Требования
 

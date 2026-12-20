@@ -1,0 +1,48 @@
+{"event_type": "alert", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "alert", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "alert", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "alert", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "alert", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.10", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "alert", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "alert", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "203.0.113.20", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "alert", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "198.51.100.30", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "alert", "src_ip": "192.0.2.40", "dest_ip": "192.0.2.100", "alert": {"signature": "Synthetic IDS alert", "severity": 2}}
+{"event_type": "dns", "src_ip": "192.0.2.40", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "192.0.2.50", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "dns", "src_ip": "192.0.2.50", "dest_ip": "192.0.2.53", "dns": {"type": "query", "rrname": "example.invalid"}}
+{"event_type": "flow", "src_ip": "192.0.2.50", "dest_ip": "192.0.2.100"}

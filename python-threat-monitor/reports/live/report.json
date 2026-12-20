@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "mode": "live",
+    "synthetic_vt_data": false,
+    "dns_threshold": 5,
+    "suricata": {
+      "status": "ok",
+      "valid_events": 2,
+      "skipped_rows": 0
+    },
+    "virustotal": {
+      "status": "ok",
+      "requests_attempted": 2,
+      "ips_checked": 2,
+      "ips_without_result": 0,
+      "statuses_by_ip": {
+        "1.1.1.1": "ok",
+        "8.8.8.8": "ok"
+      }
+    },
+    "ips_observed": 2,
+    "findings_count": 0,
+    "risk_is_lower_bound_if_source_unavailable": true
+  },
+  "findings": []
+}

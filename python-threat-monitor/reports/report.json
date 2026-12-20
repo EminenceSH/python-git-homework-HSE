@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "mode": "demo",
+    "synthetic_vt_data": true,
+    "dns_threshold": 5,
+    "suricata": {
+      "status": "ok",
+      "valid_events": 48,
+      "skipped_rows": 0
+    },
+    "virustotal": {
+      "status": "ok",
+      "requests_attempted": 0,
+      "ips_checked": 5,
+      "ips_without_result": 0,
+      "statuses_by_ip": {
+        "192.0.2.40": "ok",
+        "192.0.2.50": "ok",
+        "198.51.100.30": "ok",
+        "203.0.113.10": "ok",
+        "203.0.113.20": "ok"
+      }
+    },
+    "ips_observed": 5,
+    "findings_count": 4,
+    "risk_is_lower_bound_if_source_unavailable": true
+  },
+  "findings": [
+    {
+      "ip": "203.0.113.10",
+      "events": 20,
+      "alerts": 5,
+      "dns_queries": 15,
+      "vt_malicious": 6,
+      "vt_suspicious": 2,
+      "vt_status": "ok",
+      "correlated": true,
+      "risk_score": 100,
+      "risk_level": "critical",
+      "reasons": [
+        "suricata_alert",
+        "frequent_dns",
+        "virustotal_detection"
+      ],
+      "action": "simulated_block_and_notify",
+      "notification": "console_only"
+    },
+    {
+      "ip": "203.0.113.20",
+      "events": 12,
+      "alerts": 2,
+      "dns_queries": 10,
+      "vt_malicious": 3,
+      "vt_suspicious": 1,
+      "vt_status": "ok",
+      "correlated": true,
+      "risk_score": 65,
+      "risk_level": "high",
+      "reasons": [
+        "suricata_alert",
+        "frequent_dns",
+        "virustotal_detection"
+      ],
+      "action": "notify",
+      "notification": "console_only"
+    },
+    {
+      "ip": "198.51.100.30",
+      "events": 11,
+      "alerts": 1,
+      "dns_queries": 10,
+      "vt_malicious": 1,
+      "vt_suspicious": 1,
+      "vt_status": "ok",
+      "correlated": true,
+      "risk_score": 35,
+      "risk_level": "medium",
+      "reasons": [
+        "suricata_alert",
+        "frequent_dns",
+        "virustotal_detection"
+      ],
+      "action": "review",
+      "notification": "not_required"
+    },
+    {
+      "ip": "192.0.2.40",
+      "events": 2,
+      "alerts": 1,
+      "dns_queries": 1,
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "vt_status": "ok",
+      "correlated": true,
+      "risk_score": 10,
+      "risk_level": "low",
+      "reasons": [
+        "suricata_alert"
+      ],
+      "action": "log_only",
+      "notification": "not_required"
+    }
+  ]
+}

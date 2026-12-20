@@ -1,0 +1,13 @@
+{
+  "logs": "data/eve.jsonl",
+  "demo_data": "data/virustotal_demo.json",
+  "output_dir": "reports",
+  "report_format": "json",
+  "api_key": "",
+  "api_timeout": 10,
+  "max_api_requests": 4,
+  "dns_threshold": 5,
+  "watchlist": [],
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}

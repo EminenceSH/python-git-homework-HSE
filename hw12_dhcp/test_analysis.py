@@ -1,10 +1,12 @@
 """Tests based on the exact four-packet educational capture, with no network access."""
 
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import MagicMock, patch
 
-from analyze import make_outputs
+from analyze import decode_with_pyshark, make_outputs
 from packet_reader import _dns_name, read_pcapng
 
 ROOT = Path(__file__).resolve().parent
@@ -36,6 +38,25 @@ class CaptureTests(unittest.TestCase):
     def test_dns_name_decoder_on_synthetic_packet(self):
         self.assertEqual(_dns_name(b'\x03www\x07example\x03org\x00', 0),
                          'www.example.org')
+
+    def test_pyshark_uses_explicit_event_loop(self):
+        capture = MagicMock()
+        packets = []
+        for row in self.rows:
+            packet = MagicMock()
+            packet.sniff_timestamp = str(row['timestamp'])
+            packet.length = str(row['frame_length'])
+            packet.__contains__.return_value = False
+            packets.append(packet)
+        capture.__iter__.return_value = iter(packets)
+        pyshark = MagicMock()
+        pyshark.FileCapture.return_value = capture
+        with patch.dict(sys.modules, {'pyshark': pyshark}):
+            result = decode_with_pyshark(ROOT / 'HW12_dhcp.pcapng')
+        self.assertEqual(len(result), 4)
+        loop = pyshark.FileCapture.call_args.kwargs['eventloop']
+        self.assertTrue(loop.is_closed())
+        capture.close.assert_called_once()
 
     def test_results_written_to_disk(self):
         with tempfile.TemporaryDirectory() as tmp:
